@@ -14,7 +14,7 @@ import sqlite3
 # #Get the API key
 # api_key = config.get("GOOGLE_API_KEY")
 
-api_key = os.get("GOOGLE_API_KEY")
+api_key = os.environ.get("GOOGLE_API_KEY")
 # Check if the key was loaded
 if not api_key:
     raise RuntimeError("GOOGLE_API_KEY not set in .env")
