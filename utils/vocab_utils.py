@@ -1,11 +1,10 @@
 # utils/vocab_utils.py
 import sqlite3
 from datetime import datetime, timedelta
-import pyphen
 from typing import List
 # from .state_utils import now_str
 
-dic = pyphen.Pyphen(lang='en')
+# dic = pyphen.Pyphen(lang='en')
 
 def normalize_word(w: str) -> str:
     return w.strip().lower()
